@@ -1,5 +1,4 @@
 # meta-version-control-forking-lab
 
-Oleksii
+Oleksii Kukharchuk
 Version Control
-test
